@@ -5,5 +5,6 @@ Asia's Coffee & Arts Festival 2027 — Tainan. Exhibitor information site by 森
 - 中文：https://morimarket.github.io/Asias-Coffee-Arts-Festival-2027-Exhibitor/
 - English：https://morimarket.github.io/Asias-Coffee-Arts-Festival-2027-Exhibitor/en/
 - 日本語：https://morimarket.github.io/Asias-Coffee-Arts-Festival-2027-Exhibitor/ja/
+- 한국어：https://morimarket.github.io/Asias-Coffee-Arts-Festival-2027-Exhibitor/ko/
 
-Version V9. 2027.04.03–04.06｜大臺南會展中心 ICC TAINAN 東展區
+Version V13. 2027.04.03–04.06｜大臺南會展中心 ICC TAINAN 東展區
